@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMZON - Premium Supplements</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>AMZON</h1>
+                <p>Premium Supplements</p>
+            </div>
+            
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#categories">Products <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#protein" data-category="protein">Protein</a></li>
+                            <li><a href="#creatine" data-category="creatine">Creatine</a></li>
+                            <li><a href="#energy" data-category="energy">Energy</a></li>
+                            <li><a href="#amino" data-category="amino">Amino Acids</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#quality">Quality Standards</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                
+                <div class="mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+            
+            <div class="social-header">
+                <a href="https://www.instagram.com/s_._jd/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/s_._jd/" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/07800925175" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Banner Section -->
+    <section class="banner" id="home">
+        <div class="container">
+            <div class="banner-content">
+                <h2>Premium Supplements <span>High Quality!</span></h2>
+                <p>Guaranteed quality and reliable ingredients to meet your health needs with confidence.</p>
+                <a href="#products" class="btn glow-effect">Browse Our Products</a>
+            </div>
+            <div class="banner-stats">
+                <div class="stat-item">
+                    <h3>Safe Formula</h3>
+                    <p>Original and safe products</p>
+                </div>
+                <div class="stat-item">
+                    <h3>Various Choices</h3>
+                    <p>Suitable for all needs</p>
+                </div>
+                <div class="stat-item">
+                    <h3>High Quality Materials</h3>
+                    <p>Carefully selected ingredients</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Slider - FIXED SECTION -->
+    <section class="featured-slider">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Products</h2>
+                <p>Our best selling supplements</p>
+            </div>
+            
+            <div class="swiper featuredSwiper">
+                <div class="swiper-wrapper">
+                    <!-- Products will be loaded by JavaScript -->
+                </div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header">
+                <h2>All Supplements</h2>
+                <p>Explore our complete product range</p>
+            </div>
+            
+            <div class="category-tabs">
+                <button class="tab-btn active" data-category="all">All Products</button>
+                <button class="tab-btn" data-category="protein">Protein</button>
+                <button class="tab-btn" data-category="creatine">Creatine</button>
+                <button class="tab-btn" data-category="energy">Energy</button>
+                <button class="tab-btn" data-category="amino">Amino Acids</button>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Products loaded by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Quality Standards -->
+    <section class="quality" id="quality">
+        <div class="container">
+            <div class="section-header">
+                <h2>Quality Standards</h2>
+                <p>We adhere to the highest quality standards in all our products</p>
+            </div>
+            
+            <div class="quality-grid">
+                <div class="quality-item">
+                    <i class="fas fa-certificate"></i>
+                    <h3>Trusted Quality</h3>
+                    <p>We guarantee the quality of all our product ingredients from certified sources</p>
+                </div>
+                <div class="quality-item">
+                    <i class="fas fa-flask"></i>
+                    <h3>Proven Effectiveness</h3>
+                    <p>All our products have undergone effectiveness tests before distribution</p>
+                </div>
+                <div class="quality-item">
+                    <i class="fas fa-balance-scale"></i>
+                    <h3>Precise Balance</h3>
+                    <p>We ensure the optimal balance of ingredients in each product</p>
+                </div>
+                <div class="quality-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Complete Safety</h3>
+                    <p>All products are safe to use and feature high quality</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Modal -->
+    <div class="product-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <div class="product-image">
+                    <img id="modal-product-img" src="" alt="Product Image">
+                </div>
+                <div class="product-details">
+                    <h2 id="modal-product-title"></h2>
+                    <div class="product-category" id="modal-product-category"></div>
+                    
+                    <div class="product-specs">
+                        <h3>Specifications</h3>
+                        <ul id="modal-product-specs"></ul>
+                    </div>
+                    
+                    <div class="product-price">
+                        <span id="modal-product-price"></span>
+                        <span class="original-price" id="modal-product-original-price"></span>
+                    </div>
+                    
+                    <a href="https://wa.me/07800925175" target="_blank" class="whatsapp-btn">
+                        <i class="fab fa-whatsapp"></i> Order via WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>AMZON</h2>
+                    <p>Premium Supplements</p>
+                    <p>High quality supplements for your fitness journey</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#quality">Quality Standards</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-categories">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="#protein">Protein Supplements</a></li>
+                        <li><a href="#creatine">Creatine</a></li>
+                        <li><a href="#energy">Energy Boosters</a></li>
+                        <li><a href="#amino">Amino Acids</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-social">
+                    <h3>Connect With Us</h3>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/s_._jd/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/s_._jd/" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/07800925175" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                    <p><i class="fas fa-phone"></i> 07800925175</p>
+                    <p><i class="fas fa-envelope"></i> info@amzonsupplements.com</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 AMZON Premium Supplements. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
